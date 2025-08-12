@@ -1,0 +1,42 @@
+gameId: game-001
+title: A Beginner's Lead Against a Notrump Contract
+difficulty: beginner
+description: Learn the fundamentals of leading a low card from a long suit against a 3NT contract.
+players:
+  north:
+    hand: ["S A", "S K", "S 6", "H J", "H 10", "D K", "D J", "D 9", "C 7", "C 6", "C 5", "C 4", "C 3"]
+  east:
+    hand: ["S 9", "S 8", "S 7", "H A", "H Q", "H 8", "D Q", "D 8", "D 6", "D 5", "C A", "C K", "C J"]
+  south:
+    hand: ["S Q", "S J", "S 5", "S 4", "S 3", "H K", "H 9", "H 7", "H 6", "D A", "D 10", "C 10", "C 9"]
+  west:
+    hand: ["S 10", "S 2", "H 5", "H 4", "H 3", "H 2", "D 7", "D 4", "D 3", "D 2", "C Q", "C 8", "C 2"]
+bidding:
+  - player: south
+    bid: 1NT
+  - player: west
+    bid: Pass
+  - player: north
+    bid: 3NT
+  - player: east
+    bid: Pass
+  - player: south
+    bid: Pass
+  - player: west
+    bid: Pass
+contract: 3NT
+declarer: south
+lead:
+  player: west
+  card: H 5
+playByTrick:
+  - trickNumber: 1
+    cardsPlayed: ["H 5", "H 10", "H K", "H A"]
+    winner: east
+    explanation: West's lead of the fourth-highest from their longest and strongest suit (Hearts) is a standard opening. East wins with the Ace, setting up a winning sequence for their side.
+  - trickNumber: 2
+    cardsPlayed: ["C A", "C 3", "C 10", "C 2"]
+    winner: east
+    explanation: East continues with the Clubs, aiming to cash their winners and get in again to run their heart suit.
+  # ... Additional tricks would follow.
+gameExplanation: The theme of this game is how defenders can establish a long suit to defeat a notrump contract. West’s initial lead from their longest and strongest suit is a textbook play. East’s role is to cash their high card in that suit and then return a card to West to allow them to take their winners.
