@@ -22,6 +22,7 @@
 import { ref, computed } from 'vue'
 import LearnBidding from './tabs/LearnBidding.vue'
 import LearnCardPlay from './tabs/LearnCardPlay.vue'
+import TablePlay from './tabs/TablePlay.vue'
 
 const activeTab = ref('play')
 
@@ -37,6 +38,12 @@ const tabs = [
     label: 'Learn Card Play',
     icon: '🃏',
     component: 'LearnCardPlay'
+  },
+  {
+    id: 'table',
+    label: 'Table Play',
+    icon: '🎮',
+    component: 'TablePlay'
   }
 ]
 

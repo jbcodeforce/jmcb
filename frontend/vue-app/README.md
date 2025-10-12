@@ -45,18 +45,18 @@ vue-app/
 
 ## Key Features
 
-### 🎯 **Bridge Learning Platform**
+### Bridge Learning Platform
 - **Play Fixed Game**: Practice with pre-set bridge hands
 - **Learn Bidding**: Interactive bidding lessons and conventions
 - **Learn Card Play**: Declarer and defensive play techniques
 
-### 🔐 **Authentication System**
+### **Authentication System**
 - User registration and login
 - JWT token-based authentication
 - Protected routes and automatic redirects
 - Persistent login state
 
-### 🎨 **Modern UI/UX**
+### **Modern UI/UX**
 - Responsive design for all devices
 - Clean, professional appearance
 - Smooth animations and transitions

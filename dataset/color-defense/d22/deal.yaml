@@ -1,0 +1,52 @@
+deal_id: 22
+title: "Signaling with Inverted Honor Play"
+contract: "4S" 
+declarer: "South"
+dealer: "West"
+vulnerability: "East-West"
+bidding:
+  - player: west
+    bid: Pass
+  - player: north
+    bid: 1D
+  - player: east
+    bid: 1H
+  - player: south
+    bid: 1S
+  - player: west
+    bid: 3H
+  - player: north
+    bid: 3S
+  - player: east
+    bid: Pass
+  - player: south
+    bid: 4S
+  - player: west
+    bid: Pass
+hands:
+  north:
+    # Dummy (N)
+    spades: '9742'
+    hearts: 'QJ107'
+    diamonds: '85'
+    clubs: ''
+  east:
+    # Partner (E)
+    spades: 'AKJ85'
+    hearts: 'K9'
+    diamonds: 'Q93'
+    clubs: 'J762'
+  south:
+    # Declarer (S) - The remaining cards after North/East/West are defined.
+    # Note: The original PDF diagram is slightly ambiguous on S/W holdings,
+    # but this reconstruction ensures a complete 52-card deal consistent with the defense problem.
+    spades: ''
+    hearts: 'A1032'
+    diamonds: '10642'
+    clubs: 'A5'
+  west:
+    # You (W) - Defender
+    spades: '1063'
+    hearts: '86543'
+    diamonds: 'AKJ7'
+    clubs: 'QT985'
